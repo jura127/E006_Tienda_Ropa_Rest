@@ -34,7 +34,7 @@ public class CorsConfig {
 				patterns.add("http://127.0.0.1:*");
 				patterns.add("http://192.168.*.*:*");
 
-				registry.addMapping("/api/**")
+				registry.addMapping("/**")
 						.allowedOriginPatterns(patterns.toArray(String[]::new))
 						.allowedMethods("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS")
 						.allowedHeaders("*")
