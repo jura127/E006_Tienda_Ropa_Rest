@@ -17,17 +17,17 @@ Rama main: la rama principal del proyecto, lo que esta estable.
 
 Consola: la ventana negra o de comandos donde se escriben ordenes (en Windows: cmd, PowerShell o Git Bash).
 
-Mirar si Git ya esta instalado
+Paso 1: Mirar si Git ya esta instalado
 
 Abrir el menu de Windows, escribir cmd y darle a Enter.
 
 Escribir: git --version
 
-Si sale algo como "git version 2.47...", ya esta instalado. Puedes pasar directo al punto 3.
+Si sale algo como git version 2.47..., ya esta instalado. Puedes pasar directo al Paso 3.
 
-Si dice que no reconoce "git", hay que instalarlo (punto 2).
+Si dice que no reconoce git, hay que instalarlo (Paso 2).
 
-Instalar Git en Windows
+Paso 2: Instalar Git en Windows
 
 Ir a https://git-scm.com/downloads/win y bajar el instalador (.exe).
 
@@ -43,7 +43,7 @@ Editor: el que venga o el que quieras.
 
 Rama inicial: dejar la que recomienda o main.
 
-PATH: dejar la opcion recomendada ("Git from the command line and also from 3rd-party software").
+PATH: dejar la opcion recomendada (Git from the command line and also from 3rd-party software).
 
 Lo demas (SSH, SSL, finales de linea, consola, credenciales): dejar como viene hasta que salga Install.
 
@@ -51,7 +51,8 @@ Darle a Install, esperar a que acabe y darle a Finish.
 
 Cerrar cualquier consola abierta de antes, abrir una nueva y probar otra vez con: git --version
 
-Hacer una carpeta para tenerlo ordenado
+Paso 3: Hacer una carpeta para tenerlo ordenado
+
 En la consola nueva:
 
 Crear la carpeta (por ejemplo en C:\Proyectos):
@@ -61,7 +62,8 @@ mkdir C:\Proyectos
 Entrar dentro:
 cd C:\Proyectos
 
-Primero: bajar el backend REST (E006_Tienda_Ropa_Rest)
+Paso 4: Primero, bajar el backend REST (E006_Tienda_Ropa_Rest)
+
 Estando en C:\Proyectos:
 
 Bajar el repositorio:
@@ -83,7 +85,8 @@ Hacer: git checkout main
 
 Traer lo nuevo: git pull origin main
 
-Despues: bajar el frontend (E006_Tienda_Ropa)
+Paso 5: Despues, bajar el frontend (E006_Tienda_Ropa)
+
 Cuando ya este bajado el backend REST:
 
 Volver a C:\Proyectos:
@@ -107,7 +110,8 @@ Hacer: git checkout main
 
 Traer lo nuevo: git pull origin main
 
-Si no se quiere usar la consola (bajar en ZIP)
+Paso 6: Si no se quiere usar la consola (bajar en ZIP)
+
 En el mismo orden (primero E006_Tienda_Ropa_Rest y luego E006_Tienda_Ropa):
 
 Entrar al repositorio en GitHub.
